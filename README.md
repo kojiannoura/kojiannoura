@@ -1,34 +1,34 @@
 # Koji Annoura
 
-**Knowledge Graph Architect**
+**Knowledge Graph Architect**  
 Turning knowledge into traceable data.
 
 I work on Knowledge Graphs, graph databases, GraphRAG, SQL/PGQ, GQL, and data modeling.
 
-My focus is on how to make knowledge stable, transparent, and reusable in systems that use large language models. LLMs are powerful, but their answers can change. Important knowledge should be structured, traceable, and maintained outside the model itself.
+My focus is on making knowledge traceable, understandable, and reusable in systems that use large language models. LLMs are powerful, but their answers and interpretations can change. Important knowledge should be maintained outside the models, with its sources, relationships, and changes preserved.
 
 ## Focus Areas
 
-* Knowledge Graph design
-* GraphRAG and AI knowledge infrastructure
-* Neo4j, Cypher, and graph data modeling
-* PostgreSQL SQL/PGQ and GQL
-* Data migration and dependency modeling
-* Technical training, PoC design, and architecture review
+- Knowledge Graph design
+- GraphRAG and AI knowledge infrastructure
+- Neo4j, Cypher, and graph data modeling
+- PostgreSQL SQL/PGQ and GQL
+- Data migration and dependency modeling
+- Technical training, PoC design, and architecture review
 
 ## GitHub Projects
 
 I use GitHub as a companion space for my blog posts, talks, workshops, and demos.
 
-This account is being organized around practical examples such as:
+My projects include practical examples such as:
 
-* learning graph modeling with familiar datasets
-* modeling business card connections as a graph
-* using graphs for migration planning and dependency analysis
-* exploring SQL/PGQ with PostgreSQL
-* building traceable Knowledge Graph and GraphRAG examples
+- learning graph modeling with familiar datasets
+- modeling business card connections as a graph
+- using graphs for migration planning and dependency analysis
+- exploring SQL/PGQ with PostgreSQL
+- building traceable Knowledge Graph and GraphRAG examples
 
-The main explanations are published on my website. GitHub is used for sample data, queries, models, and reproducible technical materials.
+I publish the main explanations on my website and use GitHub to share sample data, queries, models, and examples that others can examine, test, and reuse.
 
 ## Talks and Communities
 
@@ -40,9 +40,9 @@ I regularly speak at open source, database, and data conferences about Knowledge
 
 ## Website
 
-* Website: https://annoura.com/
-* Blog: https://annoura.com/blog/
-* Services: https://annoura.com/services/
+- Website: https://annoura.com/
+- Blog: https://annoura.com/blog/
+- Services: https://annoura.com/services/
 
 ## Contact
 
